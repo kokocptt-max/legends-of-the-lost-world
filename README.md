@@ -24,6 +24,14 @@ A 2D real-time Action RPG built with **Godot 4** and **GDScript**, targeting And
 - [ ] Runtime testing in Godot
 - [ ] Android device testing
 
+### Stage 3 — Character and party foundation
+- [x] Four hero profiles with roles and base attributes
+- [x] Two starter abilities defined for each hero
+- [x] Party manager autoload with leader selection
+- [x] Greenwild party-camp screen to inspect heroes and select the party leader
+- [ ] Character sprites, animation, and playable movement
+- [ ] Runtime testing in Godot
+
 The save system currently stores starter progress data. It will be connected to real character, inventory, quest, and world state as those gameplay systems are implemented.
 
 ## Open the project
