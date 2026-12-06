@@ -1,0 +1,9 @@
+{
+  "party_size": 4,
+  "characters": [
+    {"id": "arin", "name": "Arin", "class": "Swordguard", "role": "Frontline defender", "unlock": "Available from the beginning"},
+    {"id": "mira", "name": "Mira", "class": "Ranger", "role": "Ranged support", "unlock": "Available from the beginning"},
+    {"id": "kael", "name": "Kael", "class": "Spellweaver", "role": "Arcane specialist", "unlock": "Available from the beginning"},
+    {"id": "lyra", "name": "Lyra", "class": "Shadow Assassin", "role": "Agile striker", "unlock": "Available from the beginning"}
+  ]
+}
