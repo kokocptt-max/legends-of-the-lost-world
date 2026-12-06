@@ -1,6 +1,7 @@
 extends Control
 
 var message_label: Label
+var slots_container: VBoxContainer
 
 func _ready() -> void:
 	_build_ui()
@@ -35,8 +36,10 @@ func _build_ui() -> void:
 	note.add_theme_color_override("font_color", Color("#b8c9d8"))
 	column.add_child(note)
 
-	for slot in range(1, SaveManager.SLOT_COUNT + 1):
-		_add_slot_row(column, slot)
+	slots_container = VBoxContainer.new()
+	slots_container.add_theme_constant_override("separation", 8)
+	column.add_child(slots_container)
+	_refresh_rows()
 
 	message_label = Label.new()
 	message_label.text = "Three independent save slots"
@@ -49,10 +52,10 @@ func _build_ui() -> void:
 	back.pressed.connect(_on_back_pressed)
 	column.add_child(back)
 
-func _add_slot_row(parent: VBoxContainer, slot: int) -> void:
+func _add_slot_row(slot: int) -> void:
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
-	parent.add_child(row)
+	slots_container.add_child(row)
 
 	var summary := SaveManager.get_slot_summary(slot)
 	var info := Label.new()
@@ -82,7 +85,9 @@ func _add_slot_row(parent: VBoxContainer, slot: int) -> void:
 	row.add_child(load_button)
 
 func _format_playtime(seconds: int) -> String:
-	return "%02d:%02d" % [seconds / 3600, (seconds % 3600) / 60]
+	var hours := floori(seconds / 3600.0)
+	var minutes := floori((seconds % 3600) / 60.0)
+	return "%02d:%02d" % [hours, minutes]
 
 func _on_save_pressed(slot: int) -> void:
 	var error := SaveManager.save_slot(slot)
@@ -100,15 +105,11 @@ func _on_load_pressed(slot: int) -> void:
 		message_label.text = "Could not load slot %d." % slot
 
 func _refresh_rows() -> void:
-	for child in get_children():
-		if child is CenterContainer:
-			var panel := child.get_child(0)
-			var column := panel.get_child(0)
-			for node in column.get_children():
-				if node is HBoxContainer:
-					node.queue_free()
-			for slot in range(1, SaveManager.SLOT_COUNT + 1):
-				_add_slot_row(column, slot)
+	for child in slots_container.get_children():
+		slots_container.remove_child(child)
+		child.queue_free()
+	for slot in range(1, SaveManager.SLOT_COUNT + 1):
+		_add_slot_row(slot)
 
 func _on_back_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/ui/main_menu.tscn")
