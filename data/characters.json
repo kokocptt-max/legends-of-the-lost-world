@@ -1,0 +1,52 @@
+{
+  "characters": [
+    {
+      "id": "arin",
+      "name": "Arin",
+      "class": "Swordguard",
+      "role": "Frontline defender",
+      "description": "A steadfast guardian who protects the party and holds the front line.",
+      "stats": {"hp": 140, "attack": 18, "defense": 22, "speed": 8},
+      "abilities": [
+        {"name": "Shield Break", "description": "A focused melee strike that pressures one enemy."},
+        {"name": "Guardian Stance", "description": "Raises Arin's defensive presence for a short time."}
+      ]
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "class": "Ranger",
+      "role": "Ranged support",
+      "description": "A keen-eyed ranger who attacks from a distance and helps control encounters.",
+      "stats": {"hp": 100, "attack": 21, "defense": 11, "speed": 16},
+      "abilities": [
+        {"name": "Piercing Shot", "description": "A precise ranged attack against a target."},
+        {"name": "Trail Mark", "description": "Marks a target to help the party track it."}
+      ]
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "class": "Spellweaver",
+      "role": "Arcane specialist",
+      "description": "A scholar of the Astral Core who channels controlled arcane energy.",
+      "stats": {"hp": 90, "attack": 25, "defense": 9, "speed": 10},
+      "abilities": [
+        {"name": "Astral Bolt", "description": "Launches a focused burst of arcane energy."},
+        {"name": "Aether Ward", "description": "Creates a brief protective magical ward."}
+      ]
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "class": "Shadow Assassin",
+      "role": "Agile striker",
+      "description": "A swift infiltrator who relies on mobility and carefully timed strikes.",
+      "stats": {"hp": 95, "attack": 23, "defense": 10, "speed": 20},
+      "abilities": [
+        {"name": "Umbral Dash", "description": "A quick movement technique used to close distance."},
+        {"name": "Twin Fang", "description": "A rapid pair of close-range strikes."}
+      ]
+    }
+  ]
+}
