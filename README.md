@@ -7,15 +7,24 @@ A 2D real-time Action RPG built with **Godot 4** and **GDScript**, targeting And
 - Free movement and real-time combat
 - Four heroes: Arin, Mira, Kael, and Lyra
 - Exploration, quests, equipment, and ability progression
-- Three save slots (planned)
+- Three independent save slots
 
-## Current development status
-**Stage 1 — Project foundation**
-- [x] Initial Godot project configuration
+## Development status
+
+### Stage 1 — Project foundation
+- [x] Godot project configuration
 - [x] Main menu prototype
-- [x] Placeholder world scene
-- [ ] Android export and device testing
-- [ ] Gameplay systems
+- [x] Initial world preview
+
+### Stage 2 — UI and data foundation
+- [x] Loading screen with threaded scene loading
+- [x] Three-slot save/load data scaffold
+- [x] Settings screen with master volume and fullscreen options
+- [x] Initial four-hero party roster data
+- [ ] Runtime testing in Godot
+- [ ] Android device testing
+
+The save system currently stores starter progress data. It will be connected to real character, inventory, quest, and world state as those gameplay systems are implemented.
 
 ## Open the project
 1. Install Godot 4.x.
@@ -32,5 +41,5 @@ This repository contains source files, not an APK. Android builds will be produc
 4. Real-time combat
 5. Progression, inventory, and equipment
 6. Quests and deterministic character recruitment
-7. Save/load
+7. Save/load integration
 8. Testing, optimization, and Android export
