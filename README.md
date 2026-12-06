@@ -51,3 +51,7 @@ This repository contains source files, not an APK. Android builds will be produc
 6. Quests and deterministic character recruitment
 7. Save/load integration
 8. Testing, optimization, and Android export
+
+
+## Story direction
+The canonical narrative direction is a hybrid of epic fantasy, anime JRPG character drama, and dark fantasy mystery. The seven-chapter story outline and character arcs are documented in [`docs/story_bible.md`](docs/story_bible.md).
