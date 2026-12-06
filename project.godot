@@ -1,0 +1,23 @@
+; Engine configuration file.
+; Legends of the Lost World
+
+config_version=5
+
+[application]
+config/name="Legends of the Lost World"
+config/description="A detailed pixel-art fantasy 2D Action RPG."
+run/main_scene="res://scenes/ui/main_menu.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
