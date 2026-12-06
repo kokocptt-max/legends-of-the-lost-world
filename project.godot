@@ -9,6 +9,10 @@ config/description="A detailed pixel-art fantasy 2D Action RPG."
 run/main_scene="res://scenes/ui/main_menu.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 
+[autoload]
+GameFlow="*res://scripts/autoload/game_flow.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+
 [display]
 window/size/viewport_width=1280
 window/size/viewport_height=720
