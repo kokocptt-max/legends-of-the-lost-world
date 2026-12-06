@@ -12,6 +12,7 @@ config/features=PackedStringArray("4.3", "GL Compatibility")
 [autoload]
 GameFlow="*res://scripts/autoload/game_flow.gd"
 SaveManager="*res://scripts/autoload/save_manager.gd"
+PartyManager="*res://scripts/autoload/party_manager.gd"
 
 [display]
 window/size/viewport_width=1280
